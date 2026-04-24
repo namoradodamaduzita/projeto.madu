@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Para você ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="telaSenha" class="tela">
+  <div class="card">
+    <h2>Tente acertar a senha 💖</h2>
+    <input type="password" id="senha" placeholder="Digite a senha">
+    <br><br>
+    <button onclick="verificarSenha()">Entrar</button>
+  </div>
+</div>
+
+<div id="site" class="hidden">
+
+  <div class="container">
+    <h1>Nosso cantinho ❤️</h1>
+
+    <!-- ABAS -->
+    <div class="tabs">
+      <button class="tab ativo" onclick="trocarAba(event,'feed')">📸 Feed</button>
+      <button class="tab" onclick="trocarAba(event,'reels')">🎬 Reels</button>
+    </div>
+
+    <!-- FEED -->
+<div id="feed" class="aba ativa">
+
+  <div class="post" onclick="abrirFoto(0)">
+    <img src="foto1.jpg">
+    <p>Esse dia foi especial ❤️</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(1)">
+    <img src="foto2.jpg">
+    <p>Eu amo esse momento 💖</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(2)">
+    <img src="foto3.jpg">
+    <p>Aqui eu já sabia que era você ✨</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(3)">
+    <img src="foto4.jpg">
+    <p>Eu amo esse momento 💖</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(4)">
+    <img src="foto5.jpg">
+    <p>Eu amo esse momento 💖</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(5)">
+    <img src="foto6.jpg">
+    <p>Eu amo esse momento 💖</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(6)">
+    <img src="foto7.jpg">
+    <p>Eu amo esse momento 💖</p>
+    <span class="like">🤍</span>
+  </div>
+
+  <div class="post" onclick="abrirFoto(7)">
+    <img src="foto8.jpg">
+    <p>Eu amo esse momento 💖</p>
+    <span class="like">🤍</span>
+  </div>
+</div>
+
+    <!-- REELS -->
+<div id="reels" class="aba">
+
+  <div class="reels-container">
+
+    <div class="reel">
+      <video src="video1.mp4" loop muted playsinline></video>
+      <div class="acoes">
+        <span class="btn-like">❤️</span>
+        <span class="btn-coment">💬</span>
+        <span class="btn-som">🔇</span>
+      </div>
+    </div>
+
+    <div class="reel">
+      <video src="video2.mp4" loop muted playsinline></video>
+      <div class="acoes">
+        <span class="btn-like">❤️</span>
+        <span class="btn-coment">💬</span>
+        <span class="btn-som">🔇</span>
+      </div>
+    </div>
+
+    <div class="reel">
+      <video src="video3.mp4" loop muted playsinline></video>
+      <div class="acoes">
+        <span class="btn-like">❤️</span>
+        <span class="btn-coment">💬</span>
+        <span class="btn-som">🔇</span>
+      </div>
+    </div>
+
+    <div class="reel">
+      <video src="video4.mp4" loop muted playsinline></video>
+      <div class="acoes">
+        <span class="btn-like">❤️</span>
+        <span class="btn-coment">💬</span>
+        <span class="btn-som">🔇</span>
+      </div>
+    </div>
+
+    <div class="reel">
+      <video src="video5.mp4" loop muted playsinline></video>
+      <div class="acoes">
+        <span class="btn-like">❤️</span>
+        <span class="btn-coment">💬</span>
+        <span class="btn-som">🔇</span>
+      </div>
+    </div>
+
+    <div class="reel">
+      <video src="video6.mp4" loop muted playsinline></video>
+      <div class="acoes">
+        <span class="btn-like">❤️</span>
+        <span class="btn-coment">💬</span>
+        <span class="btn-som">🔇</span>
+      </div>
+    </div>
+
+  </div> <!-- fecha reels-container -->
+</div> <!-- fecha reels -->
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-conteudo">
+
+    <div class="img-wrapper">
+      <img id="imagemModal">
+      <span class="fechar" onclick="fecharModal()">❌</span>
+    </div>
+
+    <p id="textoModal"></p>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

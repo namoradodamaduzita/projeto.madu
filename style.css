@@ -1,0 +1,256 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+/* LOGIN */
+.tela {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ABAS */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #eee;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tab.ativo {
+  background: #ff4d6d;
+  color: white;
+}
+
+.aba {
+  display: none;
+}
+
+.aba.ativa {
+  display: block;
+}
+
+/* FEED */
+.post {
+  background: white;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.post:hover {
+  transform: scale(1.02);
+}
+
+.post img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 20px;
+  background: #f3f3f3;
+}
+
+.post p {
+  padding: 10px;
+  margin: 0;
+}
+
+.like {
+  display: block;
+  padding: 10px;
+  font-size: 22px;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* REELS */
+.reel video {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-conteudo {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.img-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.img-wrapper img {
+  width: 100%;
+  max-width: 350px;
+  max-height: 60vh;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+.fechar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#textoModal {
+  margin-top: 10px;
+  padding: 12px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  border-radius: 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+.reels-container {
+  height: 80vh;
+  overflow-y: scroll;
+
+  scroll-snap-type: y mandatory;
+}
+
+.reel {
+  height: 80vh;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.acoes {
+  position: absolute;
+  right: 10px;
+  bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.acoes span {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.acoes span:hover {
+  transform: scale(1.15);
+  background: rgba(0,0,0,0.6);
+}
+
+.acoes span:active {
+  transform: scale(0.9);
+}
+
+.reel video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* ANIMAÇÃO DO CORAÇÃO */
+@keyframes explodir {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+.coracao-animado {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  pointer-events: none;
+  animation: explodir 0.6s ease forwards;
+}
